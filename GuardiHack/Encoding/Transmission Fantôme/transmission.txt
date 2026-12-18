@@ -1,0 +1,41 @@
+================================================================
+  AEGIS COMMUNICATIONS ARRAY - SECTOR 70
+  SIGNAL INTERCEPT LOG - PRIORITY: UNKNOWN
+  CAPTURED: 1988-10-23 02:17:33 UTC
+  ORIGIN: UNRESOLVED (WIRED LAYER 07)
+  STATUS: UNPROCESSED
+================================================================
+
+AEGIS NOTICE:
+  The following transmission was captured by listening post
+  SECT70-ECHO between 02:17 and 02:18 UTC. The signal was
+  broadcast on a deprecated frequency (7.83 Hz carrier wave)
+  previously decommissioned under Protocol Wired/NULL.
+
+  The Knights of Eastern Calculus division flagged this
+  transmission as potentially encoded. Standard AEGIS
+  decryption routines returned NO MATCH.
+
+  Technician note (iwakura_t):
+  "Binary stream on a dead frequency. Someone is speaking
+   to us through the noise. Or something."
+
+================================================================
+  RAW SIGNAL DATA - BEGIN
+================================================================
+
+01000111 01001000 01111011 01000011
+01101100 00110000 01110011 00110011
+01011111 01010100 01101000 00110011
+01011111 01010111 00110000 01110010
+01101100 01100100 01111101
+
+================================================================
+  RAW SIGNAL DATA - END
+================================================================
+
+  AEGIS ADVISORY: Signal matched no known allied or hostile
+  communication protocol. Archived under TACHIBANA-LABS
+  reference TL-7831023. Close the world. Open the nEXt.
+
+================================================================

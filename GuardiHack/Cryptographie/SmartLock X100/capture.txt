@@ -1,0 +1,11 @@
+# Capture BLE - appairage SmartLock X100 <-> application mobile
+# Protocole d'echange de cle : Diffie-Hellman (parametres firmware)
+
+p = 179885924925191
+g = 5
+A = 130123622872091   # trame 0x01 : cle publique du cadenas connecté
+B = 3153619257698   # trame 0x02 : cle publique de l'appli
+
+# trame 0x05 : commande 'deverrouiller' chiffree (XOR keystream SHA256)
+# keystream = sha256(str(secret_partage) + compteur_4o) concatene
+ciphertext_hex = 1bfeafb3d5ec5c8e058ceb8e712e9ecf5e78c7e71ed85ed51afd0330cfae662479e99e801f8ec1ad5f920a9a20e439a5ead6

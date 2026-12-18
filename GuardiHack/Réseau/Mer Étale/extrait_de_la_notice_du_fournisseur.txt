@@ -1,0 +1,25 @@
+NOTICE TECHNIQUE - liaison balises BuoyLink v2 (extrait, rev. 4)
+Capitainerie de Saint-Mérou - passerelle gw-smr12 (UDP/4710)
+
+1. Trame (tous les entiers en grand-boutiste)
+   "BL" | version (1) = 2 | type (1) | seq (2) | longueur (2) | charge utile | CRC-16/XMODEM (2) sur tout ce qui précède
+
+2. Types
+   01 HELLO  : nonce (8 octets) | identifiant balise (4 ASCII) | horodatage de la balise (u32, secondes epoch)
+   02 ACK    : statut (1) | identifiant de session (2)
+   03 TELEM  : horodatage balise (u32) | hauteur de houle cm (u16) | température dixièmes de °C (i16) | batterie mV (u16)
+   04 DREQ   : demande de diagnostic (la passerelle vers la balise)
+   0E DIAG   : index du morceau (u8) | nombre de morceaux (u8) | données (24 octets au plus)
+
+3. Diagnostic
+   Le message complet est la concaténation des morceaux dans l'ordre de leur index. Il est chiffré :
+     flux[i]  = SHA-256( K | compteur u32 ), compteur = 0, 1, 2 ...   (flux = concaténation des condensats)
+     clair    = chiffré XOR flux
+     K        = SHA-256( secret_site | "|" | nonce | "|" | AAAAMMJJhhmm )
+   - secret_site : secret de la révision du site en vigueur (fourni par provisiond ; une rotation a lieu en cours de journée)
+   - nonce       : celui du HELLO de la session
+   - AAAAMMJJhhmm : minute UTC à laquelle la PASSERELLE reçoit le HELLO (horloge de la passerelle, pas celle de la balise)
+   Le clair commence par "DIAG1" suivi d'un saut de ligne et se termine par le CRC-32 (u32) de tout ce qui précède.
+
+4. Remarque d'exploitation
+   Les journaux de la passerelle sont horodatés en heure locale ; les captures le sont en UTC.

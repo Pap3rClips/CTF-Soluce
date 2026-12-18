@@ -1,0 +1,49 @@
+NOTICE RAILLINK v2 (extrait, rev. 4) - supervision du dépôt, TCP/7001
+(tous les entiers sont en grand-boutiste)
+
+1. TRAME
+   "RL" | longueur de la charge (2) | type (1) | seq (1) | charge | CRC-16/XMODEM (2) sur tout ce qui précède.
+   Une trame par message ; les trames sont jointives dans le flux TCP.
+
+2. MESSAGES
+   01 HELLO   client -> passerelle : nom du poste (ASCII)
+   02 CHAL    passerelle -> client : profil (1) | nonce_s (16)
+   03 AUTH    client -> passerelle : preuve (16) | nonce_c (16)
+   04 OK      passerelle -> client : identifiant de session (2)
+   05 CMD     client -> passerelle : "DUMP" 00 nom de section
+   06 DATA    passerelle -> client : index (2) | total (2) | morceau chiffré (32 octets au plus)
+   07 BYE     fin de session
+   08 DENY    passerelle -> client : refus (statut + texte)
+
+3. AUTHENTIFICATION ET CLÉS
+   passphrase = les trois mots publiés par la passerelle sur le courtier MQTT du dépôt, sujets depot/mnt/ph/1, /2 et /3,
+                dans l'ordre de leurs numéros, séparés par un tiret.
+   K0     = PBKDF2-HMAC-SHA256( passphrase, sel = nonce_s, itérations = f(profil), 32 octets )   (itérations : voir exploitation)
+   preuve = HMAC-SHA256( K0, nonce_s | nonce_c ) tronquée à 16 octets
+   Ks     = SHA-256( K0 | nonce_c | nonce_s )
+
+4. DONNÉES
+   morceau_clair[i] = morceau_chiffré[i] XOR SHA-256( Ks | i en u32 )   (i = index du morceau ; tronquer au besoin)
+   Le fichier reconstitué (morceaux dans l'ordre de leur index) :
+     "RVM1" | longueur du code (2) | longueur des données (2) | code | données
+
+5. MACHINE RAILVM (programme exécuté par la passerelle de test)
+   Pile d'octets (arithmétique modulo 256), mémoire de 256 octets, les données sont chargées en mémoire à l'adresse 0.
+   Le pointeur d'instruction démarre à 0 ; l'exécution s'arrête à HALT.
+   01 PUSH n        empile n
+   02 DUP           duplique le sommet
+   03 SWAP          échange les deux éléments du sommet
+   04 POP           dépile
+   10 ADD  11 SUB  12 XOR  13 MUL  15 AND    dépilent b (sommet) puis a ; empilent a+b, a-b, a^b, a*b, a&b
+   14 ROL1          rotation d'un bit à gauche de l'octet du sommet
+   20 LOAD          dépile une adresse, empile l'octet en mémoire
+   21 STORE         dépile une adresse, dépile une valeur, l'écrit à l'adresse
+   30 JNZ d         dépile ; si non nul, saute de d (octet signé) ; le déplacement est compté depuis l'adresse de l'instruction JNZ
+   31 JMP d         saut inconditionnel, même règle
+   40 SYS n         dépile i ; n=1 : empile nonce_c[i mod 16] ; n=2 : empile nonce_s[i mod 16]
+   41 OUT          dépile un octet et l'ajoute à la sortie
+   50 HALT
+   La sortie d'un programme valide se termine par le CRC-32 (4 octets) de ce qui la précède.
+
+6. NOTES
+   Le courtier MQTT conserve (retain) le dernier message de chaque sujet. Les valeurs retenues peuvent être remplacées à tout moment.

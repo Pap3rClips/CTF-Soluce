@@ -1,0 +1,35 @@
+AVENANT N°3 AU CONTRAT DE PRESTATION N° KLV-2026-0417
+Accord de confidentialité‌⁠‌⁠‌⁠‌‌ renforcé
+
+Entre les soussignés :
+
+La société KELVANE‌⁠‌⁠‌‌‌‌ CONSEIL, SAS au capital de 48 000 euros, dont le siège‌⁠‌‌⁠⁠‌‌ social est situé 12 rue des Tanneurs, 69002 Lyon, représentée‌‌⁠‌⁠⁠‌⁠ par Madame Inès‌⁠‌‌⁠‌‌⁠ Varlet en sa qualité de Présidente, ci-après dénommée « le Client »,
+
+Et
+
+La société ORBIDATA‌⁠‌‌‌⁠‌‌ SERVICES, SARL au capital de 15 000 euros, dont le siège social‌‌⁠⁠⁠‌⁠‌ est situé‌⁠‌‌‌⁠⁠⁠ 4 allée‌⁠‌‌⁠‌‌‌ des Peupliers, 33700 Mérignac, représentée par Monsieur Théo‌⁠⁠⁠⁠‌⁠⁠ Rambert en sa qualité‌⁠⁠‌‌‌⁠⁠ de Gérant, ci-après dénommée‌‌⁠⁠‌‌⁠⁠ « le Prestataire‌⁠⁠‌‌‌⁠⁠ »,
+
+Il a été convenu ce qui suit.
+
+Article 2 – Définition​‍​‍‍‍‍‍ des informations​‍‍‍​‍‍‍ confidentielles
+Sont considérées​​‍‍​​​‍ comme confidentielles‌‌⁠⁠‌‌‌⁠ l'ensemble des informations, quel qu'en soit​‍‍​​‍​​ le support, communiquées‌⁠‌⁠⁠⁠⁠⁠ par une partie​‍‍‍​‍​​ à l'autre, notamment les données‌⁠⁠‌⁠⁠⁠‌ techniques, les schémas d'architecture, les identifiants d'accès, les rapports‌⁠‌⁠⁠⁠⁠⁠ intermédiaires​‍‍​‍​​​ et les correspondances internes.
+
+Article 6 – Stipulations diverses
+Toutes les autres​‍​‍‍‍‍‍ clauses​​‍‍‍​​‍ du contrat initial et de ses avenants​‍‍​​‍​​ n°1 et n°2 demeurent​​‍‍​‍​​ inchangées‌‌⁠⁠‌‌⁠⁠ et continuent de produire​​‍‍​​​‍ leurs​‍‍‍‍‍​‍ pleins effets. En cas de contradiction, les stipulations du présent‌⁠⁠⁠‌‌⁠⁠ avenant‌⁠⁠⁠‌⁠‌‌ prévalent.
+
+Article 4 – Durée
+Les obligations​‍‍​‍‍​​ définies​​‍‍​​‍‍ au présent‌⁠‌⁠⁠⁠⁠⁠ avenant​‍‍‍​​‍‍ demeurent‌⁠⁠⁠‌‌‌⁠ en vigueur pendant toute​‍​‍‍‍‍‍ la durée‌⁠⁠⁠‌⁠‌⁠ du contrat et pendant​‍‍​‍‍​‍ une période de cinq (5) ans à compter​​‍‍​​‍‍ de son terme, quelle qu'en soit‌⁠‌⁠⁠⁠⁠⁠ la cause.
+
+Article 1 – Objet
+Le présent​‍​​​‍‍‍ avenant a pour‌⁠⁠⁠‌⁠‌⁠ objet de compléter les stipulations​‍​​‍​​​ de l'article 9 du contrat‌⁠⁠‌⁠⁠⁠‌ initial‌⁠‌⁠⁠⁠⁠⁠ relatives à la confidentialité​‍‍‍‍​‍‍ des informations​‍‍‍‍​‍​ échangées​​‍‍​​‍‍ entre les parties dans​‍‍‍​​‍​ le cadre de la mission‌⁠⁠‌⁠⁠‌⁠ d'audit des systèmes​​‍‍​​​​ d'information du Client.
+
+Article 5 – Restitution
+À la fin de la mission, le Prestataire restituera‌‌⁠⁠‌‌‌‌ ou détruira, au choix​‍‍​‍‍​​ du Client, l'ensemble des documents​​‍‍​‍​​ et supports contenant des informations‌⁠⁠‌‌⁠‌‌ confidentielles, et en attestera​‍‍​‍‍‍​ par écrit​‍‍​​‍‍‍ dans​​‍‍​​‍‍ un délai‌‌⁠⁠‌‌⁠⁠ de quinze​‍‍‍​​‍‍ (15) jours.
+
+Article 3 – Obligations du Prestataire
+Le Prestataire​‍​‍‍‍‍‍ s'engage à ne divulguer aucune information confidentielle à un tiers‌⁠⁠‌⁠⁠‌‌ sans‌‌⁠⁠‌‌⁠⁠ l'accord préalable​​‍‍​‍​​ et écrit du Client. Il s'engage également​‍‍‍​​‍​ à limiter l'accès à ces informations aux seuls​‍‍‍​‍​​ membres de son personnel ayant strictement​​‍‍​​​‍ besoin d'en connaître​‍‍​​​‍‍ pour‌⁠⁠⁠⁠⁠‌⁠ l'exécution de la mission.
+
+Fait à Lyon, le 6 novembre 2026, en deux exemplaires originaux.
+
+Pour le Client                         Pour le Prestataire
+Inès Varlet                            Théo Rambert

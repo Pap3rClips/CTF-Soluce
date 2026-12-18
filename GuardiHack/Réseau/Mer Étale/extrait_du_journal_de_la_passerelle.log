@@ -1,0 +1,36 @@
+Jun 20 16:00:00 gw-smr12 systemd[1]: Time zone set to Europe/Paris (CEST, +0200)
+Jun 20 17:00:09 gw-smr12 bl-gw[311]: HELLO B-01 sid=0xd5ee from 10.20.1.1 ts_dev=+12s
+Jun 20 17:00:11 gw-smr12 bl-gw[311]: HELLO B-02 sid=0x857c from 10.20.1.2 ts_dev=-8s
+Jun 20 17:00:15 gw-smr12 bl-gw[311]: HELLO B-03 sid=0xd334 from 10.20.1.3 ts_dev=-41s
+Jun 20 17:00:17 gw-smr12 bl-gw[311]: HELLO B-04 sid=0x8377 from 10.20.1.4 ts_dev=+3s
+Jun 20 17:00:21 gw-smr12 bl-gw[311]: HELLO B-05 sid=0x398b from 10.20.1.5 ts_dev=+27s
+Jun 20 17:00:23 gw-smr12 bl-gw[311]: HELLO B-06 sid=0x3eff from 10.20.1.6 ts_dev=-15s
+Jun 20 17:00:27 gw-smr12 bl-gw[311]: HELLO B-07 sid=0x1dbd from 10.20.1.7 ts_dev=+197s (>120s, accepted: maintenance mode)
+Jun 20 17:00:29 gw-smr12 bl-gw[311]: HELLO B-08 sid=0xc633 from 10.20.1.8 ts_dev=+5s
+Jun 20 17:00:33 gw-smr12 bl-gw[311]: HELLO B-09 sid=0xfa88 from 10.20.1.9 ts_dev=-2s
+Jun 20 17:00:41 gw-smr12 bl-gw[311]: B-07 reports NTP sync lost (flags=0x02)
+Jun 20 17:04:11 gw-smr12 provisiond[204]: GET /api/v1/site/SMR-12/secret rev=2 from 10.20.0.9
+Jun 20 17:05:33 gw-smr12 systemd[1]: Started Daily apt download activities.
+Jun 20 17:07:41 gw-smr12 CRON[2301]: (root) CMD (/usr/local/bin/rotate-logs)
+Jun 20 17:10:53 gw-smr12 systemd[1]: Started Daily apt download activities.
+Jun 20 17:12:15 gw-smr12 kernel: eth0: link up 1000Mbps full duplex
+Jun 20 17:12:24 gw-smr12 bl-gw[311]: HELLO B-07 sid=0x1cc0 from 10.20.1.7 ts_dev=+197s (>120s, accepted: maintenance mode)
+Jun 20 17:12:30 gw-smr12 bl-gw[311]: DIAG B-07 sid=0x1cc0 7 fragments received
+Jun 20 17:13:35 gw-smr12 bl-gw[311]: queue depth 0, 9 buoys registered
+Jun 20 17:15:52 gw-smr12 kernel: eth0: link up 1000Mbps full duplex
+Jun 20 17:18:06 gw-smr12 CRON[2301]: (root) CMD (/usr/local/bin/rotate-logs)
+Jun 20 17:18:10 gw-smr12 systemd[1]: Started Daily apt download activities.
+Jun 20 17:21:40 gw-smr12 bl-gw[311]: HELLO B-03 sid=0x40f2 from 10.20.1.3 ts_dev=-41s
+Jun 20 17:21:44 gw-smr12 bl-gw[311]: DIAG B-03 sid=0x40f2 3 fragments received
+Jun 20 17:24:09 gw-smr12 sshd[1033]: Received disconnect from 10.20.0.9 port 51822:11
+Jun 20 17:24:22 gw-smr12 sshd[1021]: Accepted publickey for maint from 10.20.0.9 port 51822
+Jun 20 17:24:42 gw-smr12 sshd[1021]: Accepted publickey for maint from 10.20.0.9 port 51822
+Jun 20 17:34:47 gw-smr12 kernel: eth0: link up 1000Mbps full duplex
+Jun 20 17:35:02 gw-smr12 bl-gw[311]: site secret rotated rev=2 -> rev=3
+Jun 20 17:36:10 gw-smr12 provisiond[204]: GET /api/v1/site/SMR-12/secret rev=3 from 10.20.0.9
+Jun 20 17:48:24 gw-smr12 sshd[1033]: Received disconnect from 10.20.0.9 port 51822:11
+Jun 20 17:48:27 gw-smr12 bl-gw[311]: HELLO B-07 sid=0x32a2 from 10.20.1.7 ts_dev=+197s (>120s, accepted: maintenance mode)
+Jun 20 17:48:34 gw-smr12 bl-gw[311]: DIAG B-07 sid=0x32a2 7 fragments received
+Jun 20 17:50:18 gw-smr12 bl-gw[311]: HELLO B-03 sid=0x28fc from 10.20.1.3 ts_dev=-41s
+Jun 20 17:50:22 gw-smr12 bl-gw[311]: DIAG B-03 sid=0x28fc 3 fragments received
+Jun 20 17:56:28 gw-smr12 CRON[2301]: (root) CMD (/usr/local/bin/rotate-logs)

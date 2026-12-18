@@ -1,0 +1,22 @@
+################################################
+#   LuckyBytes Casino - Systeme PROVABLY FAIR  #
+################################################
+
+Notre RNG proprietaire garantit des tirages 100% equitables
+et IMPREVISIBLES. Verifiez vous-meme l'historique !
+
+Parametre public du RNG (modulo) : 4294967291
+
+Historique des 6 derniers tirages :
+  tirage #0 : 3038461987
+  tirage #1 : 2787352364
+  tirage #2 : 2623971222
+  tirage #3 : 3651808331
+  tirage #4 : 1732740020
+  tirage #5 : 4050435659
+
+--- OFFRE VIP ---
+Votre code bonus a ete chiffre avec nos prochains tirages,
+impossible a predire. Bonne chance pour le recuperer !
+code_bonus (hex) :
+  ccc4d32257c43b8edf75f5084273226530715a406e9bf2218267406772ade1e6b07136b57ef409e21dd4bd
